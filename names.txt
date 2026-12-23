@@ -1,21 +1,37 @@
 A Calculated Risk
 A Difference Of Opinion
 A Failure To Communicate
+A Fine Disregard for Awkward Facts
 A Firm But Fair Response 
 A Foregone Conclusion
 A History Of Subsequent Events 
+A Kind Word And A Two-by-Four
+A Lot Of Night Music
 A Minor Inconvenience At Most
 A Moment Held In Amber
 A Moment Of Your Time
 A Momentary Lapse Of Judgement 
+A Momentary Lapse Of Sanity
 A Murmur Of Regret 
 A Necessary Evil
 A Polite Escalation 
 A Question Of Scale 
+A Series Of Unlikely Explanations
+A Ship With A View
+A Small Note Of Disrespect
 A Study In Subtlety
+A Variation Of Sadness
 A.P. Jaccard's Starship
+Ablation
+Absently Tilting To One Side
+Absolutely No You-Know-What
 Achernar
+Action In Rehearsal
+Ad Infinitum
+Add All
+Added Value
 Adjusting For Inflation
+Advanced Case Of Chronic Patheticism
 Aeon Explorer
 Aeon Explorer MK-XIII
 Aether
@@ -23,7 +39,9 @@ Aether Sail
 Aether's Whisper
 Aetherion  
 Ag'Nesz
+Agent of Entropy
 Agnes
+Agorophile
 Al'batross IX
 Al'vin A-4Z
 Al'vin H-1T
@@ -35,14 +53,18 @@ Alathea Prime
 Albatross
 Alhambra
 Alhambra's Shadow
+All In
+All Right, This Time You Hold That End
 All Sales Are Final
 All Sales Final 
 All The Empty Spaces 
 All The Songs Left Unsung
+All Through With This Niceness And Negotiation Stuff
 Allegra
 Allegra VII
 Alpha M.A.R.S.
 Alpha M.A.R.S. Omega
+Alternate Route
 Alvin
 Alvin A-4
 Alvin H-1
@@ -54,19 +76,27 @@ An Elegant Sufficiency
 An End To All Our Questions 
 An Irrefutable Counterpoint 
 And Another Thing... 
+And You Thought THAT Was Bad
 Andromeda
 Andromeda's Quest
 Andromedan Wyrmhole
+Anger Management
+Another Fine Product From The Nonsense Factory
+Another One Bites The Dust
+Another Way To Travel
 Ant'ar-1
 Antares
-Apocalyptic Voyager
+Any Sufficiently Advanced Technology...
+Anything Legal Considered
 Apocalypse Explorer
-Apollo
+Apocalyptic Voyager
 Apollo 2
 Apollo's Fury
 Apollo's Fury MK-XXI
 Apollo's Hammer
 Apollo's Hammerhead
+Appeal To Reason
+Arbitrary
 Arcadia
 Arcadia Quest
 Arcanum
@@ -77,6 +107,7 @@ Arctic Fox II
 Arctic Fox II: Star Scavenger
 Arcturian Starship
 Arcturian Starship Nexus
+Are We There Yet?
 Ares
 Ares-9X
 Argent Voyager
@@ -87,8 +118,13 @@ Ariel
 Ariel's Bane
 Aries
 Aries Swarm
+Armchair Traveller
+Arrested Development
 Art'emitron-IV
 Artemis
+Artistic License
+As Advertised
+Ask Not
 Aster
 Aster Belt-Runner
 Asterion
@@ -101,8 +137,12 @@ Astral Mule
 Astral Nomad
 Astrolabe
 Astron Nomad  
+Asymptotic Momentum
 Atlas
 Atrium
+Atrocity Exhibition
+Attempting The Impossible
+Attitude Adjuster
 Aur
 Auriga
 Auror-6
@@ -118,18 +158,24 @@ Aurora Voyager
 Available For Parties And Small Wars
 Avalanche
 Avenger
+Awkward Customer
 Baboon
+Back By Popular Demand
+Bad for Business
+Bad Weather
 Bardolph
 Barely Adequate 
 Barnes' Star
 Barrhaven
 Bartitsu
+Beats Working
 Beezlebub
 Bellerophon
 Beowulf
 Beth
 Bethany
 Beyond Horizon
+Bigger Frog
 Bismarck's Legacy
 Black Hole Hunter
 Black Hole Seeker
@@ -143,9 +189,11 @@ Blaze Hauler
 Blitzkrieg  
 Blue Nebula
 Bode
+Boo!
 Boomer
 Boreal Comet
 Borealis Runner  
+Break Even
 Breeze
 Bremen
 Brighteye
@@ -155,8 +203,10 @@ Buccaneer
 Bucephalus
 Buck
 Buckminsterful
+But Who's Counting?
 C14 Transporter
 CA 440 Crusader
+Caconym
 Cadmus
 Caelum V  
 Calais
@@ -167,9 +217,14 @@ CAM 117 Thunderbird
 Camel
 Camelia
 Camelot
+Cantankerous
 Capella
 Capricorn
+Cargo Cult
 Carina
+Carry the 4
+Cartoon Physics
+Causal Loop
 Celestia
 Celestial Cartographer
 Celestial Cruiser
@@ -185,26 +240,41 @@ Centaurus Prime
 Centurion
 Cerberus
 Cerberus-IV  
+Chance Encounter
 Chariot
+Charitable View
+Charming But Irrational
 Cherry
 Cherry II
 Chimera
 Chimera's Wrath
 Chronos
 Chronos Cruiser
+Circumstantial Evidence
 City Ship of Alpha Prime
 Cobalt Vanguard  
 Cognitive Dissonance 
+Collateral Damage
 Colonial I
 Colossus
 Columbia
 Columbus
+Come on, Everybody's Doing It
+Come Over Here And Say That To My Face
+Complaint Department
+Congenital Optimist
 Consider The Alternative
 Constellation
 Constellation II
 Constitution
+Contents May Differ
 Contents May Have Shifted During Transit 
+Continuing Engagement
+Contrarian
+Contrarian in Denial
+Conventional Wisdom
 Cookie
+Cordiality Assured
 Corsair
 Cosmic Drifter
 Cosmic Pathfinder
@@ -212,10 +282,12 @@ Cosmic Rover
 Cosmic Sentinel
 Cosmos Cruiser
 Cosmosis
+Credibility Problem
 Crimson Maw  
 Crimson Meridian
 Crimson Phoenix
 Crusader
+Custodial Services
 Cutlass
 Cyclone
 Cyclops II
@@ -239,23 +311,41 @@ Dart
 Dasher
 Dawn
 Dawning Star
+Deadlier Than Thou
+Deal Me In
+Death and Gravity
 Deepstar  
+Degree of Freedom
 Deliberate Misunderstanding 
 Delta
 Delta Phoenix
 Delta Star
+Demented But Determined
+Determinist
 Diana
 Did I Leave The Stove On 
-Dingo
+Different Tan
+Differentiated Rental
 Discovery
 Discovery 1
 Discovery IX
+Displacement Activity
+Distant Early Warning
 Distant Star
+Distinctly Heard
+Divisible Prime
+Do it My Way
+Do Not Know, So Cannot Say
 Do Not Lick 
+Don't Let The Name Fool You
 Don't Look At Me
+Don't Make Me Come Over There
 Don't Make Me Turn This Ship Around
 Don't Make This A Habit 
 Don't Mind Me
+Don't Say You Weren't Warned
+Don't Touch That Button
+Don't Try This At Home
 Dorado
 Dorado II
 Dorado III
@@ -264,7 +354,6 @@ Dorado IX
 Dorado V
 Dorado VI
 Dorado VII
-Doris
 Dragon
 Dragon II
 Dragon III
@@ -272,12 +361,14 @@ Dragon's Fury
 Dragonfire Explorer
 Dragonfly
 Drake
+Drake Equation
+Dramatic Exit
 Dreadnought  
 Dreamer's Horizon
 Duskrunner
 Dysat
-Dyson
 Eagle
+Easy Does It
 Echo Of A Supernova
 Echoes of Infinity
 Eclipse
@@ -285,51 +376,75 @@ Eclipse Marauder
 Eclipse Runner  
 Eclipse Voyager
 Eclipse's Shadow
+Eight Rounds Rapid
 Elisa
 Elysium's Star
 Emberfall
+Empiricist
 Endeavour
 Endurance
 Enterprise
 Enterprise IIC
 Envoy-7  
-Enya
 Eon's Explorer
 Erebus
+Error Of Your Ways
+Eschatologist
 Eternity's End
+Ethics Gradient
 Eureka
 Europa
+Even Odds
 Event Horizon
 Eventide
-Everest
 Everwatch  
+Everything I Say Is A Lie
 Excalibur
+Excuses And Accusations
 Existential Crisis On Deck Five
 Expedition
+Experiencing A Significant Gravitas Shortfall
 Explorer
 Explorer II
 Explorer's Quest
+Extreme Prejudice
 F-1
 F-104
+Face to the Sun
+Factoring the Prime Directive
 Falcon
 Falcon 7
 Falcon 7E
 Falcon 8
 Falcon's Flight
+Falling Outside The Normal Moral Constraints
 Far Wanderer
+Fate Amenable To Change
+Fearful Angel Treading
 Fell
 Fenix
 Fenrir Class  
 Fenris
 Ferryman's Lament
-Fiji
+Figure Brooding on Madness
+Final Argument
+Final Word
+Fine Till You Came Along
 Firebird
+Five Minutes for Fighting
 Flamingo
 Flarehawk  
+Flash In The Pan
 Fletcher
+Flexible Demeanour
 For Future Reference
 For Scientific Purposes, Mostly
 For Your Own Good 
+Formal Complaint
+Forty Two And Counting
+Four Sigma Event
+Fractally Wierd
+Frank Exchange Of Views
 Franklin
 Freedom
 Freedom Express
@@ -338,6 +453,10 @@ Frost Talon
 Frostbyte Carrier  
 Frostfire
 Fulcrum
+Full House
+Full Refund
+Funny Meeting You Here
+Funny, It Worked Last Time...
 Fury FTR-8
 Furywing  
 Galactica
@@ -364,6 +483,7 @@ Gemini Prime
 Gemini VII
 Gemini-B
 Genesis
+Germane Riposte
 Ghost
 Ghost Runner
 Giri
@@ -377,6 +497,7 @@ Goblin Mk II
 Goblin Mk III
 Goblin Mk IV
 Goblin Mk V
+God Told Me To Do It
 Goliath
 Goliath GCR-12
 Goliath Prime  
@@ -384,18 +505,30 @@ Gossamer Wing
 Gravitas  
 Graviton
 Gravity Is Just A Suggestion 
+Grey Area
 Grieta Mariposa
 Griffin
 Grizzly
+Grooving Up Slowly
+Guilty By Association
+Guilty Partner
 Gulfstream IV
 Gulfstream V
+Gunboat Diplomat
 Hades
 Hadley's Hope
+Halation Effect
 Halcyon
 Halcyon Drift  
 Hammerhead
+Hand Me The Gun And Ask Me Again
+Happy Birthday!
+Happy Idiot Talk
 Harpoon
 Hawk
+He Went Mad, So I Shot Him
+Headcrash
+Healthy, Wealthy & Wise
 Helios
 Helios Explorer
 Helios II
@@ -404,12 +537,17 @@ Helix Explorer
 Helix Raider
 Hellhound  
 Helmsman’s Pride  
+Helpless In The Face Of Your Beauty
 Hercules
+Heresiarch
 Hermes
+Hidden Income
+Highpoint
 Himalaya
 Hindenburg
 Hold My Beer
 Hold My Drink 
+Honest Mistake
 Honeybee
 Hooker
 Horde
@@ -417,39 +555,63 @@ Horizon Express
 Horizon Seeker
 Hornblower
 Hornet
+Horse of Another Color
+Hostile Witness
+How Many Was That?
 Hunter
 Hunter-Killer
+Hylozoist
 Hyperion
 Hyperion Hammer
 Hyperion Reach  
 Hypernova Cruiser
+I Am Aching To Give Somebody A Beating And Today Is Your Lucky Day
 I Am Not Lost 
+I Blame My Mother
+I Blame The Parents
+I Blame Your Mother
 I Can Hear You Thinking 
 I Can Probably Handle It 
 I Contain Multitudes, And Also Drones
 I Did It For A Bet 
 I Did The Math
 I Did The Math 
+I Don't Need A Tie For Gravitas
 I Forgot The Premise 
-Your Cooperation Is Appreciated 
 I Have The Moral High Ground 
 I Make A Lousy First Impression
+I Said, I've Got A Big Stick
+I Saw It First
+I Thought He Was With You
+I'm Just Getting Started
+I'm Sure I had It Around Here Somewhere
 I'm Sure It's Fine
 I'm Sure It's Nothing
 I'm The Reason For The Rules
+I've Added You to my Kill-File
 I've Had Better Days
 I've Heard Worse 
 I've Seen Worse
 Icarus
 Icarus Mk.III  
 Icarus Reborn
+Identity Crisis
+If You Are Feeling Sinister
+If You Don't Schedule Time For Maintenance, Your Equipment Will Schedule It For You
+Immovable Force
 Imperial Dreadnought
+In One Ear
+Inappropriate Response
 Inevitable Conclusion 
 Inferno Claw  
 Infinite Horizon
 Infinite Passage
+Infinite Recursion
+Injury Time
+Intellectual Interference
 Interstellar Horizon
 Interstellar Vanguard
+Into The Breach
 Intrepid
 Invincible
 Invincible Star
@@ -457,16 +619,24 @@ Iridarium Flyer
 Ironclad
 Ironclad X  
 Ironwood
+Irreconcilable Differences
+Irregular Apocalyse
+Irresistible Object
 It Gets Better
 It Seemed Like A Good Idea At The Time 
 It Was Fun While It Lasted
+It Was Like That When I Got Here
 It's A Dry Heat
+It's Character Forming
+It's My Party And I'll Cry If I Want To
 It's Probably Nothing
+Its Not Me You Should Be Worried About
 Jade Serpent
 Jaguar
 Jaguar II
 Jaguar III
 Jaguar IV
+Jaundiced Outlook
 Javelin Zeta  
 Javelin-9  
 Jotunheim Express  
@@ -475,17 +645,25 @@ Juno
 Juno Drifter  
 Jupiter
 Jupiter Explorer
+Just Another Victim Of The Ambient Morality
+Just Checking
 Just Following Orders
 Just Following The Narrative 
 Just Passing Through
+Just Read The Instructions
+Just Testing
 K-V Astraea  
+Kakistocrat
 Kangaroo
+Keep That Frequency Clear
 Kestrel
 Kestrel One  
 Kestrel's Flight
 Kethonian Scout
+Killing Time
 Kingfisher
 Kingfisher II
+Kiss The Blade
 Kobold
 Kobold Lacrosse
 Kodiak
@@ -499,15 +677,22 @@ Kuznetsov
 Kuznetsova II
 Lagrange Point
 Lancer Prime  
+Lapsed Pacifist
 Last Known Trajectory
+Lasting Damage
+Laugh While You Can
+Learned Response
 Lenin
 Lenin's Revolution
+Let Them Hate So Long As They Fear
+Let Us Prey
 Let's Not Make A Scene
 Let's Not Make This Complicated 
 Let's See What This Button Does
 Leviathan
 Liberator
 Libra Star  
+Lightly Seared On The Reality Grill
 Lima
 Lima A
 Lima B
@@ -516,8 +701,15 @@ Lima D
 Lima E
 Lima F
 Lima G
+Limiting Factor
+Little Rascal
+Liveware Problem
 Loki
 Loki VII
+Long View
+Look Who Just Turned Up
+Look, I'm a Plowshare!
+Lucid Nonsense
 Luminar Echo  
 Luminara
 Luna
@@ -534,6 +726,8 @@ Maggie
 Maglev
 Magna Carta
 Magnitude
+Make My Day
+Malice Aforethought
 Mallincam
 Malmo 52
 Malmo Marauder
@@ -551,6 +745,7 @@ Marengo
 Marx
 Mary
 Maverick
+Maybe Its Time
 Medusa
 Megabot
 Megalodon
@@ -561,6 +756,7 @@ Mercy
 Meridian Star
 Mermaid
 Merrill
+Metastable
 Meteor Strike  
 Miko
 Milton
@@ -570,9 +766,12 @@ Mimosa
 Minnie
 Minor Course Correction 
 Minor Inconvenience 
+Minority Report
 Minsky
 Mirage V  
+Misophist
 Missouri's Glory
+Mistake Not...
 Mk 5 Mod. 1
 Mk 5 Mod. 2
 Mk 7 Valiant
@@ -580,19 +779,25 @@ Mk 7 Warlord
 Moa
 Moffard Marig
 Mombasa
+Momentary Diversion
 Monad
 Mondra
+Monotonic Increase
 Montana
 Moonlit Path
 Moth
 Motumbi's Discovery
+Move To Strike
 Muninn
 Muse
 My Other Job Is Being Right 
 My Other Ship Is A Planet 
+My Other Vehicle's A GSV
 My Patience Is A Finite Resource 
 Myrtilus
 Myshkin
+Mythoclast
+Nasty Brutish and Short
 Nautilus
 Nautilus II
 Nautilus III
@@ -612,18 +817,34 @@ Nebula Voyager
 Nebula's Breath
 Nebula's Fury
 Nebulon
+Necessary, Therefore Possible
 Nemesis NS-11
+Nervous Energy
+Never Talk To Strangers
+New Toy
 Nexus
 Nightingale
 Nimbus
 Nimbus 2000
 Nirvana
+No Fixed Abode
 No Further Questions 
 No Hard Feelings
+No More Mr Nice Guy
+No One Knows What The Dead Think
+No Patience And No Time
+No Rest for the Wicked
+No Viable Alternative
 Nomad
 Nomad II
+Not A Contrarian
+Not Disquieting At All
+Not In My Back Yard
+Not Invented Here
 Not Lost, Just Exploring
 Not To Be Taken Internally 
+Not Wanted On Voyage
+Nothing Up My Sleeve
 Nova
 Nova Explorer
 Nova Guardian
@@ -632,6 +853,8 @@ Nova Prime
 Nova Serpent
 Novaclad  
 Now For The Hard Part 
+Now Look What You've Made Me Do
+Now We Try It My Way
 Nubian
 NX-2
 Oberon
@@ -644,15 +867,20 @@ Object #7 Ganymede
 Object #8 Titan
 Object #9 Juno
 Object #9 Tau Ceti
+Objection Overruled
 Oblivion
+Obscure Reference
+Observer Shock
 Obsidian Ridge  
 Oceanus Prime
+Octopus's Garden
 Odin
 Odin II
 Odin's Chariot
 Odyssey
 Odyssey-Delta  
 Odyssey-Prime  
+Of Course I Still Love You
 Olympia
 Omega
 Omega Star Cruiser
@@ -660,10 +888,18 @@ Omega's Dawn
 Omega's Triumph
 Omicron Theta
 Omniscience
+Once Is Enough
+One For Sorrow
+One Koan Clapping
+One Word Dictionary
 Only A Flesh Wound
+Only Slightly Bent
+Oops
+Opaque Logic
 Or
 Oran
 Orbital Destroyer
+Orbital Transfer
 Orbitus
 Orion
 Orion (Starfire)
@@ -687,21 +923,35 @@ Orion's Glory
 Orion's Guardian
 Oscar
 Otter
+Out Of Context Problem
+Out On Bail
+Outstanding Contribution To The Historical Process
+Over By Christmas
+Oversimplified Neutrino Cascade
 Owl
 P-Wing
+Pace of Nature
 Paladin
 Paladin II
 Panther
 Panther II
 Panther's Roar
+Paradigm Shift
 Paradox
+Parasitical Haven
+Pareto Was Wrong
+Passing By And Thought I'd Drop In
+Peace Makes Plenty
 Pegasus
 Pegasus Prime
+Pelagian
 Per My Last Communiqué 
 Peregrine  
+Perfidy
 Perseus
 Phantom Edge  
 Phantom Runner
+Phlogiston Pump
 Phoebe
 Phoenix
 Phoenix Ascendant
@@ -709,21 +959,37 @@ Phoenix Explorer
 Phoenix Flame
 Pintail
 Pioneer
+Plastic Cheap
 Plato
+Plausible Deniability
 Plausible Deniability 
+Playing Dice With The Universe
 Please Form An Orderly Queue 
-Pluto
+Pocket Change
+Point Of Entry
+Poke It With A Stick
 Polaris Dawn
 Polaris Vanguard  
+Post-Grindstone Nose
+Premeditating
+Pressure Drop
+Pressure Of Grace
+Pride Comes Before A Fall
+Prime Mover
 Princeton
 Prism Scythe  
 Probably A Metaphor
 Probably Harmless 
+Problem Child
 Prodigium
 Professional Courtesy 
+Profit Margin
+Prosthetic Conscience
 Proteus
 Proxima's Hope
 Proximae
+Public Nuisance
+Qualifier
 Quantum
 Quantum Dream
 Quantum Explorer
@@ -733,9 +999,11 @@ Quantum Tempest
 Quasar Blade  
 Quasar Leap  
 Queen
-Queen of Stars
-Queen of the Night
-Queen of the Stars
+Queen Of Stars
+Queen Of The Night
+Queen Of The Stars
+Questionable Ethics
+Quietly Confident
 R3
 Radiant Dawn
 Rama
@@ -747,28 +1015,38 @@ Rama 21
 Rama 22
 Rama II
 Raven Spire  
+Ravished By The Sheer Implausibility Of That Last Statement
 Raza
 Raza, Mk. 3
 Raza, Mk. 4
 Raza, Mk. 5
 Razor
 Read The Fine Print
+Reality Graft
 Reasonable Application Of Force 
+Reasonable Excuse
+Recent Convert
+Reciprocity
+Reconnaissance Without End
 Red Baron
 Redgauntlet
 Redwing  
+Reformed Nice Guy
+Refreshingly Unconcerned With The Vulgar Exigencies Of Veracity
 Reider
 Reitan
 Remus' Legacy
 Renaissance
+Repeat Until Done
 Revenge
+Revisionist
 Riftblade  
 Rigel
 Risorgimento
 Riven
 Roanoke
 Robin
-Rocinante
+Rock Solid And Suspiciously Convenient Alibi
 Rogue
 Romulus
 Rondelle
@@ -781,6 +1059,7 @@ Rusthound
 Rustler's Moon
 Rutherford
 Sabre
+Sacrificial Victim
 Sagan
 Sagittarius A
 Sahara
@@ -802,11 +1081,14 @@ Scorpia
 Scorpio
 Scorpion
 Scout
+Screaming in Space
+Screw Loose
 Scythe
 Seawolf
 Sebastian I
 Sebo 110
 Sebo 52
+Secret Ingredient
 Sedgwick
 Sedna
 Sentinel
@@ -817,7 +1099,9 @@ Serendipity
 Serendipity II
 Serendipity R
 Serenity
+Serious Applicants Only
 Serving The Narrative
+Sevenfold
 Sewell
 Shadow Explorer
 Shadowblade
@@ -828,18 +1112,28 @@ Shenzhou III
 Shenzhou V
 Shenzhou VI
 Shenzhou VII
+Shoot Them Later
+Shopping List
 Shuttle
 Sid
 Sidewinder
+Signal To Noise
 Silver Surfer
 Silverback
+Simplicity Itself
 Sirius
+Size Isn't Everything
 Skorpiyan Leviathan
 Skybreaker
 Skylark
+Sleeper Service
 Slightly More Than You Can Chew
 Slightly Out Of Phase 
 Slightly Used God
+Smile Tolerantly
+So Minimal As to Be Actually Negative
+So Much For Subtlety
+Sober Counsel
 Solar
 Solar Clipper
 Solar Mite  
@@ -849,13 +1143,19 @@ Solar Warden
 Solaris
 Some Assembly Required
 Some Exceptions May Apply
+Someone Else's Problem
+Sorry, My Trigger Finger Slipped
+Space Monster
 Spacechase
 Spacewar
 Spartan
 Sphinx
+Spinal Clacker
 Spitfire
 Spruce
 Spruce II
+Spurious Signal
+Standard Deviant
 Standard Deviation From The Mean
 Star
 Star Fury
@@ -865,6 +1165,7 @@ Star Phoenix
 Starbase T2
 Starblade
 Starbound Navigator
+Stardust Highway
 Starfighter
 Starfighter Experimental
 Starfire
@@ -884,14 +1185,23 @@ Starman Mk4
 Starraker
 Starry Horizon
 Starstrider
+State Of The Nation
+Statistics Maker
+Steely Glint
 Stella Maris
 Stellar Flare
 Stellar Storm
 Stellaris
 Stellarum
 Stingray
+Stood Far Back When Tact Was Handed Out
+Stranger Here Myself
+Stranger In The Night
 Sturgeon
 Subsequent To The Warning
+Subtle Shift In Emphasis
+Sucker Punch
+Sufficiently Long Lever
 Sun God
 Sunburst
 Sunship
@@ -906,23 +1216,32 @@ Super Orion
 Super Satellite
 Super Shuttle
 Supernova Seeker
-Sydney
+Suppressed Evidence
+Sure Bet
+Surprise Surprise
+Sweet And Full of Grace
+Synchronize Your Dogmas
+Tactical Grace
+Tangency
 Tartarus
 Tau Ceti
 Teachable Moment 
+Teething Problems
 Tempest
 Tempest Class  
 Tempest II
 Tempest TGR-44
 Terms And Conditions Apply
-Terms And Conditions May Apply 
 Terra Nova
+Thank You And Goodnight
 That Escalated Quickly 
 That's A Tomorrow Problem
 That's Not My Department 
 The Achilles Gambit
 The Answer Is Obvious 
+The Anticipation Of A New Lover's Arrival
 The Arrow Of Time Has A Quiver
+The Art of Conversation
 The Big Papi
 The Black Pearl
 The City
@@ -930,24 +1249,33 @@ The City Ships of Beta
 The City Ships of Delta
 The City Ships of Zeta
 The Consequence Of Waking Up 
+The Continuation Of Politics
 The Courtesy Of A Quick End 
+The Cultivation Of Ideas
+The Ends Of Invention
 The Feeling Of Being Watched
 The Fleet of Fennus
-The Galaxy
+The Good Example
 The Kindness Of Strangers
 The Last Thing You'll Never See 
 The Logic Of Small Things
 The Logic Of Unfinished Things 
+The Means Justify The End
+The Night Is Dark And Full of Terrors
+The Only Thing We Have to Fear
+The Ordeal of Sleep
 The Orion IV (The Great Journey)
 The Orion Replica
 The Other
 The Path Of Least Resistance
+The Precise Nature Of The Catastrope
 The Problem Is Now Resolved 
+The Problem with Inertia
 The Sanguine
 The Scenic Route Was Worth It
 The Shape Of The Argument 
 The Ships of Earth
-The ships of the Alpha Colony
+The Ships of the Alpha Colony
 The Slow Cancellation Of The Future 
 The Slow Work Of Centuries 
 The Sound Of Inevitability 
@@ -958,64 +1286,96 @@ The Starship Drake
 The Starship Orion
 The Sum Of All Our Choices
 The Sum Of All Probabilities 
+The Treachery Of Images
+The Usual But Etymologically Unsatisfactory
 The Weight Of Expectation 
+The Woman Named Tomorrow
 There Will Be No Second Warning 
+They Couldn't Hit An Elephant At This Dist-
+They Looked Hostile To Me...
+Thick As A Brick
 Things Could Always Be Worse 
 This Concludes The Negotiation 
 This Conversation Is Over
 This Counts As A Warning 
+This End Up
 This Is Going To Be Expensive 
 This Is Going To Escalate Quickly
 This Is My Good Side
 This Is Not A Drill 
+This Is Not A Pipe
 This Is The Easy Way (For Me)
 This Is The Part Where It Gets Interesting 
 This Is Why We Can't Have Nice Things
 This Will All Make Sense Later
 This Will Not End Well (For You)
+Thorough But ... Unreliable
+Through The Looking Glass
 Thunder Child
 Thunder Reel  
 Thunderbird
 Thunderbolt MCR-23
 Thunderstrike
+Time Off For Bad Behavior
 Time Traveller
 Titan
 Titan's Fury
 Titan’s Fury  
 Titanforge  
 Titanic II
+To Be Continued
+To The Left
 Tornado
+Total Internal Reflection
+Trade Surplus
 Transcendent
+Transient Atmospheric Phenomenon
 Transit
 Transitway
 Transporter
 Trident
 Trilaxian carrier
 Troy
+Truth From Error
 Twilight's Embrace
 Typhoon
+Ultimate Ship The Second
 Umbra
 Umbra Sentinel  
+Unacceptable Behaviour
+Undesirable Alien
+Undocumented Feature
+Unfortunate Conflict Of Evidence
+Uninvited Guest
 Unity's Promise
+Universal Infrastructure
+Unreliable Witness
 Unresolved Variable 
 Unsolicited Advice
 Unsolicited Opinion
+Unspoken Language
+Untidy Intentions
+Unwitting Accomplice
 Uranian Guard  
 Uranus
 Ursa Major
 Ursa Majoris  
 Ursa Minor
 Ursine  
+Useful Idiot
+Vacuum Sonar
 Valiant
 Valkyrie
 Valkyrie Apex  
 Valkyrie II
+Value Judgement
 Vampire
 Vanduul Dyson
 Vanguard
 Vanguard VSR-17
 Vaporrunner
 Vega
+Velvet Anvil
 Venus
 Vesper
 Vesuvius
@@ -1032,6 +1392,8 @@ Vortex Starfire
 Voyager
 Vulcan
 Vulcan Queen
+Waiting For The Rhyme
+War Office, Wanna Fight?
 Warden Crest  
 Warhawk-Nova  
 Warp Explorer
@@ -1047,17 +1409,32 @@ Warthog
 Waverider
 Wayfarer's Hope
 Wayfinder
+We Avoid Temptation But It Keeps Finding Us
 We Both Know How This Ends 
 We Have Been Here Before 
+We Haven't Met But You're A Great Fan Of Mine
+We Were Never Here
 We've Been Over This
 Wedge
+Well I Was In The Neighbourhood
 Wendell
 Wendy
+What Are The Civilian Applications?
+What Is The Answer and Why?
 What's The Worst That Could Happen?
+When In Doubt, Use More
+Where There's Smoke
+Who’s Your Daddy?
 Wildfire
+Will Do Sketchy Things For Money
+Winging It
+Wisdom Like Silence
+Within Reason
 Wolfsbane  
 Worcester
+Work In Progress
 Works On My Machine
+Would You Like Fries With That?
 Wyvern
 X-15
 X-20
@@ -1073,26 +1450,43 @@ Xalax's Starcraft
 Xanthean Explorer
 Xena
 Xenarite Envoy
+Xeno's Arrow
+Xenocrat
+Xenoglossicist
 Xenon
 Xenon Star  
 Xenon Strider  
 Xenon XCR-5
+Xenophobe
 XZ-11 Raider  
+Yawning Angel
 Yearning
 Yggdrasil
 Ymir Explorer  
 Ymir’s Hammer  
 You And Whose Army?
+You Call This Clean?
+You Did NOT Just Say that
 You Get What You Pay For
+You Go First
 You Had To Be There
+You May Not Be The Coolest Person Here
+You Should See The Other Guy
 You Should See The Other Guy 
 You Were Followed 
 You Were Warned
+You Will Be Sorted
+You Would If You Really Loved Me
+You'll Clean That Up Before You Leave
+You'll Thank Me Later
+Your Cooperation Is Appreciated 
 Your Objections Have Been Noted
+Youthful Indiscretion
 Z
 Z-95
 Z-Craft Destroyer  
 Z-wing
+Zealot
 Zee
 ZeeRider
 Zenith Flyer  
@@ -1101,8 +1495,11 @@ Zephyr
 Zephyr's Kiss
 Zephyrus  
 Zephyrus Rift  
+Zero Credibility
+Zero Gravitas
 Zeus
 Ziggy
 Zodiac
+Zoologist
 Zoom
 Zoranthian Cruiser
